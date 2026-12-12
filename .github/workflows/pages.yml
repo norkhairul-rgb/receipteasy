@@ -24,7 +24,7 @@ jobs:
       - name: Prepare public demo
         run: |
           mkdir -p _site
-          cp index.html _site/index.html
+          cp index.html sitemap.xml _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
